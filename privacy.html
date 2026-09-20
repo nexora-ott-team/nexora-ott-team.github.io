@@ -79,7 +79,7 @@
 
 <header>
   <h1>Nexora Play — Gizlilik Politikası</h1>
-  <p class="meta">Yürürlük: 6 Eylül 2026 &middot; Sürüm 1.5 &middot; Dil: Türkçe</p>
+  <p class="meta">Yürürlük: 20 Eylül 2026 &middot; Sürüm 1.6 &middot; Dil: Türkçe</p>
 </header>
 
 <p class="lede">Nexora Play bir medya oynatıcısıdır. Gizliliğinize önem veriyoruz.</p>
@@ -87,8 +87,15 @@
 <h2><span class="n">1</span>Topladığımız Bilgiler</h2>
 <p>
   Nexora Play'in hesap veya giriş sistemi yoktur. Geliştirici olarak kişisel verilerinizi
-  kendi sunucularımıza toplamayız, saklamayız veya satmayız.
+  toplamayız, saklamayız veya satmayız.
   <strong>Uygulamada reklam gösterilmez ve kullanım analizi (analytics) yapılmaz.</strong>
+</p>
+<p>
+  Tek istisna teknik bir aracıdır: Spor bölümündeki maç programını getirmek için
+  işlettiğimiz sunucu (bkz. 2. bölüm) isteğinizi veri sağlayıcıya iletir. Bu isteklerde
+  kimliğiniz, hesabınız veya oynatma listeniz <strong>gönderilmez</strong>; yalnızca tarih
+  ve lig gibi sorgu bilgileri gider. Her internet isteğinde olduğu gibi IP adresiniz teknik
+  olarak görünür; bunu kullanıcı profili oluşturmak için kullanmayız.
 </p>
 <p>Yerel olarak saklanan veriler:</p>
 <ul>
@@ -108,6 +115,9 @@
   <li><strong>TMDB</strong> (themoviedb.org): Film/dizi afişlerini ve bilgilerini göstermek için içerik başlıkları sorgu olarak gönderilir.</li>
   <li><strong>OpenSubtitles</strong> (opensubtitles.com): Altyazı aradığınızda içerik başlığı sorgu olarak gönderilir. Yalnızca siz altyazı aramasını başlattığınızda kullanılır.</li>
   <li><strong>radio-browser.info</strong>: Radyo bölümündeki istasyon dizinini sağlar. Yaptığınız arama sözcükleri ile tür/ülke seçimleriniz sorgu olarak gönderilir. Bu hizmet topluluk tarafından işletilen, ücretsiz ve açık bir dizindir; hesap gerektirmez.</li>
+  <li><strong>Nexora Play spor servisi</strong> (kplay-spor.kplaytv.workers.dev): Spor Merkezi'ni açtığınızda maç programını getirmek için bizim işlettiğimiz aracı sunucuya istek gider. Gönderilen tek bilgi sorgu parametreleridir (tarih, lig kimliği). Sunucu bu isteği veri sağlayıcıya iletir; hesap bilgisi, oynatma listeniz veya cihaz kimliğiniz iletilmez ve kullanıcı kaydı tutulmaz.</li>
+  <li><strong>API-Football</strong> (api-football.com): Futbol fikstürünü sağlayan veri sağlayıcıdır. Uygulama bu servise doğrudan bağlanmaz; istek yukarıdaki aracı sunucu üzerinden iletilir.</li>
+  <li><strong>TheSportsDB</strong> (thesportsdb.com): Futbol dışındaki spor dallarının müsabaka listesi için doğrudan sorgulanır. Gönderilen bilgi spor dalı adı ve tarihtir.</li>
   <li><strong>Yayın akışı (EPG) sağlayıcıları</strong>: Program rehberi dosyaları indirilir; bu isteklerde kişisel veri gönderilmez.</li>
   <li><strong>Google Play Faturalandırması</strong></li>
   <li><strong>Cihazınızın sesli yazma (konuşma tanıma) hizmeti</strong>: Sesli komut özelliğini kullandığınızda ses verisi, cihazınızda kurulu olan konuşma tanıma hizmetine iletilir. Çoğu Android cihazda bu hizmet Google tarafından sağlanır ve o hizmetin kendi gizlilik politikasına tabidir. Ayrıntı için 3. bölüme bakınız.</li>
