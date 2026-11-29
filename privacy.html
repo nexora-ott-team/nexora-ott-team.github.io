@@ -79,27 +79,42 @@
 
 <header>
   <h1>Nexora Play — Gizlilik Politikası</h1>
-  <p class="meta">Yürürlük: 20 Eylül 2026 &middot; Sürüm 1.6 &middot; Dil: Türkçe</p>
+  <p class="meta">Yürürlük: 29 Kasım 2026 &middot; Sürüm 1.7 &middot; Dil: Türkçe</p>
 </header>
 
 <p class="lede">Nexora Play bir medya oynatıcısıdır. Gizliliğinize önem veriyoruz.</p>
 
 <h2><span class="n">1</span>Topladığımız Bilgiler</h2>
 <p>
-  Nexora Play'in hesap veya giriş sistemi yoktur. Geliştirici olarak kişisel verilerinizi
-  toplamayız, saklamayız veya satmayız.
+  Nexora Play'in hesap veya giriş sistemi yoktur. Kişisel verilerinizi satmayız,
+  üçüncü taraflarla paylaşmayız.
   <strong>Uygulamada reklam gösterilmez ve kullanım analizi (analytics) yapılmaz.</strong>
 </p>
 <p>
-  Tek istisna teknik bir aracıdır: Spor bölümündeki maç programını getirmek için
-  işlettiğimiz sunucu (bkz. 2. bölüm) isteğinizi veri sağlayıcıya iletir. Bu isteklerde
-  kimliğiniz, hesabınız veya oynatma listeniz <strong>gönderilmez</strong>; yalnızca tarih
-  ve lig gibi sorgu bilgileri gider. Her internet isteğinde olduğu gibi IP adresiniz teknik
-  olarak görünür; bunu kullanıcı profili oluşturmak için kullanmayız.
+  Aşağıda açıklanan iki isteğe bağlı durum dışında verileriniz sunucularımıza
+  gönderilmez.
+</p>
+<h3>a) Spor bölümü teknik aracı</h3>
+<p>
+  Spor bölümündeki maç programını getirmek için işlettiğimiz sunucu (bkz. 2. bölüm)
+  isteğinizi veri sağlayıcıya iletir. Bu isteklerde kimliğiniz, hesabınız veya
+  oynatma listeniz <strong>gönderilmez</strong>; yalnızca tarih ve lig gibi sorgu
+  bilgileri gider. Her internet isteğinde olduğu gibi IP adresiniz teknik olarak
+  görünür; bunu kullanıcı profili oluşturmak için kullanmayız.
+</p>
+<h3>b) Web Cihaz ID (isteğe bağlı)</h3>
+<p>
+  Listelerinizi web panelinden (indir.kplaypanel.win/hesap) eklemeyi seçerseniz,
+  cihazınızın takma kimliği (KP-XXXX-XXXX cihaz kodu ve sanal MAC adresi) eşitleme
+  isteğiyle bizim sunucumuza gönderilir ve panelde eklediğiniz liste bilgileri
+  (M3U bağlantısı veya Xtream sunucu adresi/kullanıcı adı/şifresi) sunucumuzda
+  saklanır. Bu veriler yalnızca sizin cihazınıza listeyi iletmek için kullanılır,
+  başka amaçla işlenmez ve başkalarıyla paylaşılmaz. Bu özelliği hiç kullanmazsanız
+  bu veriler sunucumuza gitmez. Yönetim ve silme yöntemleri için 7. bölüme bakınız.
 </p>
 <p>Yerel olarak saklanan veriler:</p>
 <ul>
-  <li>Girdiğiniz oynatma listesi bilgileri (Xtream kullanıcı adı/şifresi, portal/MAC adresi, M3U bağlantıları)</li>
+  <li>Girdiğiniz oynatma listesi bilgileri (Xtream kullanıcı adı/şifresi, portal/MAC adresi, M3U bağlantıları — web panelinden eşitlenenler dahil)</li>
   <li>Kullanıcı profilleri (ad, avatar, PIN)</li>
   <li>İzleme geçmişi, favoriler ve indirilen içerikler</li>
   <li>Radyo favorileriniz ve son dinlediğiniz istasyonlar</li>
@@ -117,6 +132,7 @@
   <li><strong>radio-browser.info</strong>: Radyo bölümündeki istasyon dizinini sağlar. Yaptığınız arama sözcükleri ile tür/ülke seçimleriniz sorgu olarak gönderilir. Bu hizmet topluluk tarafından işletilen, ücretsiz ve açık bir dizindir; hesap gerektirmez.</li>
   <li><strong>Nexora Play spor servisi</strong> (kplay-spor.kplaytv.workers.dev): Spor Merkezi'ni açtığınızda maç programını getirmek için bizim işlettiğimiz aracı sunucuya istek gider. Gönderilen tek bilgi sorgu parametreleridir (tarih, lig kimliği). Sunucu bu isteği veri sağlayıcıya iletir; hesap bilgisi, oynatma listeniz veya cihaz kimliğiniz iletilmez ve kullanıcı kaydı tutulmaz.</li>
   <li><strong>API-Football</strong> (api-football.com): Futbol fikstürünü sağlayan veri sağlayıcıdır. Uygulama bu servise doğrudan bağlanmaz; istek yukarıdaki aracı sunucu üzerinden iletilir.</li>
+  <li><strong>Cihaz listesi paneli</strong> (indir.kplaypanel.win ve nexora-api.kplaypanel.win — bizim işlettiğimiz): Web Cihaz ID özelliğini kullanmayı seçerseniz (bkz. 1b) listelerinizi bu panelden yönetirsiniz. Eşitleme isteğinde cihazınızın takma kimliği (KP-XXXX-XXXX cihaz kodu ve sanal MAC adresi) gönderilir; panele sizin girdiğiniz liste bilgileri (M3U bağlantısı ya da Xtream sunucu adresi/kullanıcı adı/şifresi) bizim sunucumuzda saklanır ve yalnızca sizin cihazınıza iletilir. Bu veriler başka amaçla işlenmez ve üçüncü taraflarla paylaşılmaz; listeyi uygulamada sildiğinizde sunucudaki kopyası da silinir. Aynı sunucuda kullanıcı hesabı, e-posta veya izleme kaydı tutulmaz.</li>
   <li><strong>TheSportsDB</strong> (thesportsdb.com): Futbol dışındaki spor dallarının müsabaka listesi için doğrudan sorgulanır. Gönderilen bilgi spor dalı adı ve tarihtir.</li>
   <li><strong>Yayın akışı (EPG) sağlayıcıları</strong>: Program rehberi dosyaları indirilir; bu isteklerde kişisel veri gönderilmez.</li>
   <li><strong>Google Play Faturalandırması</strong></li>
@@ -198,6 +214,13 @@
   verilerinizin tamamı silinir. Ayrıca
   <a href="mailto:ayglkadr89@gmail.com">ayglkadr89@gmail.com</a> adresine yazarak
   verilerinizin silinmesini talep edebilirsiniz.
+</p>
+<p>
+  <strong>Web Cihaz ID listeleri:</strong> Web panelinden eşitlenen bir listeyi
+  uygulamada sildiğinizde sunucudaki kopyası da otomatik silinir. Uygulamayı
+  kaldırdıktan sonra panelde kalan liste kayıtlarının tamamının silinmesini
+  <a href="mailto:ayglkadr89@gmail.com">ayglkadr89@gmail.com</a> adresinden talep
+  edebilirsiniz.
 </p>
 
 <h2><span class="n">8</span>Değişiklikler ve İletişim</h2>
